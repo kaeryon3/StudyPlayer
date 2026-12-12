@@ -1,0 +1,11 @@
+User-agent: *
+Disallow: /StudyPlayer/watch
+Disallow: /StudyPlayer/history
+Disallow: /StudyPlayer/library
+Disallow: /StudyPlayer/reading
+Disallow: /StudyPlayer/vocabulary
+Disallow: /StudyPlayer/account
+Disallow: /StudyPlayer/admin
+Disallow: /StudyPlayer/api/
+
+Sitemap: https://kaeryon3.github.io/StudyPlayer/sitemap.xml
